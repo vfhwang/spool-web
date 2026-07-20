@@ -61,3 +61,15 @@ body {
   font-size: 1rem;
   opacity: 0.6;
 }
+
+.privacy-link {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: 'ABCStefan', sans-serif;
+  font-weight: 400;
+  font-size: 0.85rem;
+  color: #000;
+  opacity: 0.5;
+}
