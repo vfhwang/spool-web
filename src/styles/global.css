@@ -62,14 +62,20 @@ body {
   opacity: 0.6;
 }
 
-.privacy-link {
+.footer-links {
   position: fixed;
   bottom: 24px;
   left: 50%;
   transform: translateX(-50%);
+  display: flex;
+  gap: 24px;
+}
+
+.footer-links a {
   font-family: 'Inter', sans-serif;
   font-weight: 700;
   font-size: 0.85rem;
   color: #000;
   opacity: 0.5;
+  text-decoration: none;
 }
