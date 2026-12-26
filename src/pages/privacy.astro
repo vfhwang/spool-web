@@ -14,14 +14,15 @@ import '../styles/global.css';
     <main>
       <a class="home" href="/">← spool</a>
       <h1>Privacy Policy</h1>
-      <p class="updated">Effective 20 July 2026</p>
+      <p class="updated">Effective 26 December 2026</p>
 
       <p>
         Spool is an iPhone app for capturing one-second video clips and weaving
         them into little films, on your own or together with friends. This
         policy explains what information Spool handles and what happens to it.
-        The short version: there are no accounts, no ads, no tracking, and your
-        videos never touch our servers.
+        The short version: there are no accounts, no ads and no tracking. Your
+        videos stay on your phone unless you choose to send them to a shared
+        spool.
       </p>
 
       <h2>What we collect</h2>
@@ -30,16 +31,26 @@ import '../styles/global.css';
         <li>A random identifier generated on your device the first time you open the app. It is not derived from you or your device and cannot be used to identify you outside of Spool.</li>
         <li>The display name and emoji you choose when you join a shared spool.</li>
         <li>Shared spool details: the title, invite code, who's a member, and basic clip metadata — when a clip was captured, how long it is, and its position in the spool.</li>
+        <li>The clips you send to a shared spool, with their sound, for up to 30 days. See below.</li>
         <li>Content reports you submit, so we can review them.</li>
       </ul>
 
       <h2>Your videos stay yours</h2>
       <p>
-        Video and audio are never uploaded to our servers. Clips live on your
-        device, and when you share clips with other members of a spool they
-        travel directly between your devices. Camera, microphone, and photo
-        library access are used only to capture and save clips, entirely on
-        your device.
+        Spools you make on your own never leave your phone. Camera, microphone,
+        and photo library access are used only to capture and save clips.
+      </p>
+      <p>
+        In a shared spool, clips can send themselves so everyone in it gets
+        them. When that's on, the clips you add to that spool are uploaded to
+        our server over an encrypted connection. Only people in the spool can
+        download them, and the uploaded copies are deleted automatically after
+        30 days. We don't watch them or use them for anything else, unless
+        someone reports a problem that we need to look into.
+      </p>
+      <p>
+        You can turn this off for any spool from its invite screen. Clips then
+        only move directly between phones that are near each other.
       </p>
 
       <h2>How we use information</h2>
@@ -47,14 +58,19 @@ import '../styles/global.css';
         The information above is used for exactly one thing: keeping shared
         spools in sync between members. We don't run ads, we don't use
         analytics or tracking SDKs, and we never sell or share your
-        information with anyone.
+        information with anyone. Our server and its storage are run on
+        Cloudflare, which holds this data on our behalf.
       </p>
 
       <h2>Deletion</h2>
       <p>
-        Leaving a spool (or being removed from one) deletes your clip metadata
-        from that spool on our server. To have everything associated with your
-        identifier deleted, email us and we'll take care of it.
+        Deleting one of your clips from a shared spool removes it from our
+        server, and from the other phones in the spool the next time they sync.
+        If you leave a spool, clips you've already sent stay for the others, so
+        delete any you don't want to leave behind first. If you're removed from
+        a spool, your clips are deleted from our server, but people keep copies
+        they already have. To have everything associated with your identifier
+        deleted, email us and we'll take care of it.
       </p>
 
       <h2>Children</h2>
